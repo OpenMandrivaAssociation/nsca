@@ -1,7 +1,7 @@
 Summary:	NSCA daemon for Nagios
 Name:		nsca
 Version:	2.9.2
-Release:	1
+Release:	2
 License:	GPL
 Group:		System/Servers
 URL:		https://sourceforge.net/projects/nagios/
