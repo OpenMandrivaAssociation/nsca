@@ -38,7 +38,7 @@ to the NSCA daemon on the central machine that runs Nagios.
 %prep
 
 %setup -q
-%patch0 -p0
+%patch 0 -p0
 
 cp %{SOURCE1} nsca.init
 
